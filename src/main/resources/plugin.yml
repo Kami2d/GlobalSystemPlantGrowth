@@ -1,0 +1,6 @@
+main: plant.growth.com.GlobalSystemPlantGrowth
+version: 1.0.0
+name: GlobalSystemPlantGrowth
+author: Kamee2d
+description: Advanced global plant growth system with biome, light, and altitude mechanics
+api-version: 1.21

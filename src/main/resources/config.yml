@@ -1,0 +1,83 @@
+biomes:
+  WHEAT:
+    - PLAINS
+    - SAVANNA
+  SWEET_BERRIES:
+    - TAIGA
+    - SNOWY_TAIGA
+  CARROT:
+    - DESERT
+    - SAVANNA
+    - BADLANDS
+    - SUNFLOWER_PLAINS
+  POTATO:
+    - TAIGA
+    - GROVE
+    - WINDSWEPT_HILLS
+    - SUNFLOWER_PLAINS
+  BEETROOT:
+    - FOREST
+    - DARK_FOREST
+    - SUNFLOWER_PLAINS
+  MELON:
+    - SAVANNA
+  PUMPKIN:
+    - SAVANNA
+  SUGAR_CANE:
+    - SWAMP
+  OAK:
+    - FOREST
+    - FLOWER_FOREST
+    - DARK_FOREST
+    - PLAINS
+    - SUNFLOWER_PLAINS
+    - BIRCH_FOREST
+    - OLD_GROWTH_BIRCH_FOREST
+    - WINDSWEPT_HILLS
+    - WINDSWEPT_FOREST
+    - WINDSWEPT_GRAVELLY_HILLS
+    - SWAMP
+    - MANGROVE_SWAMP
+  SPRUCE:
+    - TAIGA
+    - SNOWY_TAIGA
+    - OLD_GROWTH_PINE_TAIGA
+    - OLD_GROWTH_SPRUCE_TAIGA
+    - GROVE
+    - WINDSWEPT_FOREST
+  BIRCH:
+    - FOREST
+    - BIRCH_FOREST
+    - OLD_GROWTH_BIRCH_FOREST
+    - FLOWER_FOREST
+  JUNGLE:
+    - JUNGLE
+    - SPARSE_JUNGLE
+    - BAMBOO_JUNGLE
+  ACACIA:
+    - SAVANNA
+    - SAVANNA_PLATEAU
+    - WINDSWEPT_SAVANNA
+  DARK_OAK:
+    - DARK_FOREST
+  CHERRY:
+    - CHERRY_GROVE
+  MANGROVE:
+    - MANGROVE_SWAMP
+
+altitude:
+  minY: 63
+  maxY: 120
+
+greenhouse:
+  enabled: true
+  block: SHROOMLIGHT
+  radius: 5
+
+settings:
+  require_sunlight: true
+  enable_day_cycle: true
+
+timer:
+  enabled: true
+  stage_time: 30
